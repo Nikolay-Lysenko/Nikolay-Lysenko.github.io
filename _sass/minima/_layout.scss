@@ -126,6 +126,8 @@
   padding: $spacing-unit 0;
   flex: 1;
   text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
 .page-heading {
@@ -175,13 +177,13 @@
 }
 
 .post-title {
-  @include relative-font-size(2.625);
+  @include relative-font-size(2.3);
   letter-spacing: -1px;
   line-height: 1;
   text-align: left;
 
   @include media-query($on-laptop) {
-    @include relative-font-size(2.25);
+    @include relative-font-size(2.15);
   }
 }
 
